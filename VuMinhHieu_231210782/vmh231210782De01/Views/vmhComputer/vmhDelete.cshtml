@@ -1,0 +1,11 @@
+@model vmhMsvDe01.Models.vmhComputer
+@{
+    Layout = "~/Views/Shared/_vmhLayout.cshtml";
+}
+<h2>Xác nhận xóa</h2>
+<p>Bạn có chắc muốn xóa: <strong>@Model.vmhComName</strong> ?</p>
+<form asp-action="vmhDeleteConfirmed" method="post">
+    <input type="hidden" asp-for="vmhComId" />
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a asp-action="vmhIndex" class="btn btn-secondary">Hủy</a>
+</form>

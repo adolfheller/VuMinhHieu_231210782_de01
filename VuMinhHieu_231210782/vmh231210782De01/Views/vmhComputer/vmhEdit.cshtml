@@ -1,0 +1,31 @@
+@model vmhMsvDe01.Models.vmhComputer
+@{
+    Layout = "~/Views/Shared/_vmhLayout.cshtml";
+}
+<h2>Sửa vmhComputer</h2>
+
+<form asp-action="vmhEdit" method="post">
+    <div class="mb-3">
+        <label asp-for="vmhComName" class="form-label"></label>
+        <input asp-for="vmhComName" class="form-control" />
+        <span asp-validation-for="vmhComName" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="vmhComPrice" class="form-label"></label>
+        <input asp-for="vmhComPrice" class="form-control" />
+        <span asp-validation-for="vmhComPrice" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="vmhComImage" class="form-label"></label>
+        <input asp-for="vmhComImage" class="form-control" />
+    </div>
+    <div class="mb-3 form-check">
+        <input asp-for="vmhComStatus" class="form-check-input" />
+        <label asp-for="vmhComStatus" class="form-check-label"></label>
+    </div>
+    <button type="submit" class="btn btn-success">Lưu</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

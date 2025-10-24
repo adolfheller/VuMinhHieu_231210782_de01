@@ -1,0 +1,14 @@
+@model vmhMsvDe01.Models.vmhComputer
+@{
+    Layout = "~/Views/Shared/_vmhLayout.cshtml";
+}
+<h2>Chi tiết</h2>
+<dl class="row">
+    <dt class="col-sm-2">Tên</dt>
+    <dd class="col-sm-10">@Model.vmhComName</dd>
+    <dt class="col-sm-2">Giá</dt>
+    <dd class="col-sm-10">@Model.vmhComPrice</dd>
+    <dt class="col-sm-2">Trạng thái</dt>
+    <dd class="col-sm-10">@(Model.vmhComStatus ? "Còn hàng" : "Hết hàng")</dd>
+</dl>
+<p><a asp-action="vmhIndex">Quay lại</a></p>

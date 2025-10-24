@@ -1,0 +1,31 @@
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>vmh - Ứng dụng quản lý</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body>
+    <div class="container">
+        <header class="my-3">
+            <h1>vmh - Ứng dụng quản lý (vmhMsvDe01)</h1>
+            <nav>
+                <a asp-controller="vmhHome" asp-action="vmhIndex">Trang chủ</a> |
+                <a asp-controller="vmhHome" asp-action="vmhContact">Liên hệ</a> |
+                <a asp-controller="vmhComputer" asp-action="vmhIndex">Quản lý vmhComputer</a>
+            </nav>
+        </header>
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+        <footer class="border-top pt-3">
+            <p>Duong Van Hao - 221090088</p>
+        </footer>
+    </div>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
